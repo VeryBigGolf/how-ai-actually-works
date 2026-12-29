@@ -1,0 +1,151 @@
+{
+  "signature": "Almost everything is white and black. Blue shows where you are, what to press and the first of two things. Orange shows the second thing, and what went wrong.",
+  "refusals": [
+    "No gradients, glows, glass or shadows: the page is flat.",
+    "No box inside a box: only things you can touch sit in a bordered card.",
+    "No pills above headings, no hype words.",
+    "No number that was not computed on the page."
+  ],
+  "deliberate": {
+    "colour-gradient": "All of them are flat bars and lines drawn with a hard edge (progress, score bars, slider tracks). None is a fade.",
+    "image-drawn-art": "The drawings are diagrams of the maths, computed live, not stand-ins for photographs.",
+    "type-no-scale": "The extra sizes belong to the vendored KaTeX stylesheet."
+  },
+  "name": "How AI Actually Works",
+  "subject": "An interactive maths textbook that lets students build every kind of AI by hand, from rules to the Transformer.",
+  "type": {
+    "display": {
+      "family": "Commissioner",
+      "fallback": "system-ui, sans-serif",
+      "source": "@fontsource-variable/commissioner (all axes), SIL OFL 1.1"
+    },
+    "text": {
+      "family": "Commissioner",
+      "fallback": "system-ui, sans-serif",
+      "source": "@fontsource-variable/commissioner, SIL OFL 1.1"
+    },
+    "mono": {
+      "family": "Source Code Pro",
+      "fallback": "monospace",
+      "source": "SIL OFL 1.1, code only"
+    },
+    "sizes": [
+      13,
+      15,
+      17,
+      20,
+      24,
+      32,
+      50
+    ],
+    "base": 17,
+    "leading": {
+      "text": 1.68,
+      "display": 1.16
+    },
+    "measure": 65,
+    "fluid_from": 36
+  },
+  "color": {
+    "palette": {
+      "harmony": "one blue and one orange on white",
+      "source": "The owner's reference: a clean course app with a white page, a blue #4c8ad4 and an orange #eba53c. The orange is darkened here so that thin rings and lines stay visible on white.",
+      "ground": {
+        "hue": 0,
+        "chroma": 0,
+        "lightness": 1.0
+      },
+      "ink": {
+        "hue": 262,
+        "chroma": 0.013,
+        "lightness": 0.21
+      },
+      "primary": {
+        "hue": 256,
+        "chroma": 0.14,
+        "lightness": 0.53
+      }
+    },
+    "semantic": {
+      "good": 256,
+      "warn": 65,
+      "bad": 65,
+      "info": 256
+    },
+    "chart": 0,
+    "modes": [
+      "light"
+    ],
+    "focus": "primary",
+    "values": {
+      "bg": "#fff",
+      "paper": "#fff",
+      "plot": "#fff",
+      "sheet": "#f6f8fb",
+      "rail": "#fff",
+      "line": "#e4e8ef",
+      "grid": "#edf0f5",
+      "edge": "#ced5e0",
+      "axis": "#98a2b3",
+      "ink": "#15181e",
+      "soft": "#4b515c",
+      "mute": "#646c79",
+      "c": "#2b69b8",
+      "hi": "#2b69b8",
+      "hi-2": "#255ca3",
+      "on-hi": "#fff",
+      "tint": "#e9f1fb",
+      "focus": "#2b69b8",
+      "one": "#4c8ad4",
+      "zero": "#d97d0d",
+      "one-bg": "#e6eff9",
+      "zero-bg": "#fef5e6",
+      "one-m": "#a3c3ea",
+      "cell": "#4c8ad4",
+      "zero-m": "#f0c078",
+      "Q": "#4c8ad4",
+      "K": "#d97d0d",
+      "V": "#15181e",
+      "M": "#d97d0d",
+      "P": "#8a94a5",
+      "Q-t": "#2864b0",
+      "K-t": "#9c5700",
+      "V-t": "#15181e",
+      "M-t": "#9c5700",
+      "P-t": "#5c6573",
+      "P-m": "#c3cad5",
+      "Q-bg": "#e3edf9",
+      "K-bg": "#fdf0dc",
+      "M-bg": "#fdf0dc",
+      "good": "#2864b0",
+      "bad": "#9c5700"
+    }
+  },
+  "space": {
+    "base": 4,
+    "steps": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      16,
+      24,
+      32
+    ]
+  },
+  "radius": {
+    "sm": 8,
+    "md": 10
+  },
+  "shadow": "none",
+  "motion": {
+    "press": 80,
+    "fast": 150,
+    "base": 200,
+    "slow": 320,
+    "ease": "cubic-bezier(.2,.8,.2,1)"
+  }
+}
