@@ -1,6 +1,8 @@
 # How AI Actually Works
 
-An interactive textbook, from IF and THEN rules to the Transformer. Open `index.html` in any modern browser. No build step, server, account or internet connection is needed.
+**Live site:** https://verybiggolf.github.io/how-ai-actually-works/
+
+An interactive textbook, from IF and THEN rules to the Transformer. Open the live site above, or open `index.html` in any modern browser. No build step, server, account or internet connection is needed.
 
 26 of the 36 lessons are written: 1 to 22, 26, 27, 31 and 36. The other ten are listed as "Planned" and say so when you open them.
 
